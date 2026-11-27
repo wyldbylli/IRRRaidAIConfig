@@ -1,6 +1,6 @@
 # IRR Raid AI Config
 
-**Adjust bot difficulty while you’re playing a raid in Incursion: Red River.**
+**Adjust bot difficulty while you’re playing a raid in Incursion: Red River.**    CTRL+SHFT+G to open settings 
 
 Start with **Recruit**, **Regular**, **Veteran**, or **Elite**, then make the raid a little easier or harder without leaving it. If you want more control, scroll down and adjust individual settings like how far bots can see, how quickly they spot you, and how soon they start aiming.
 
